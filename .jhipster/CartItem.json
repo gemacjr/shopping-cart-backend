@@ -1,0 +1,50 @@
+{
+  "annotations": {
+    "changelogDate": "20251014185346"
+  },
+  "applications": "*",
+  "clientRootFolder": "shoppingCartBackend",
+  "databaseType": "sql",
+  "fields": [
+    {
+      "fieldName": "quantity",
+      "fieldType": "Integer",
+      "fieldValidateRules": ["required", "min"],
+      "fieldValidateRulesMin": "1"
+    },
+    {
+      "fieldName": "unitPrice",
+      "fieldType": "BigDecimal",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "totalPrice",
+      "fieldType": "BigDecimal"
+    },
+    {
+      "fieldName": "addedDate",
+      "fieldType": "Instant"
+    }
+  ],
+  "microserviceName": "shoppingCartBackend",
+  "name": "CartItem",
+  "relationships": [
+    {
+      "otherEntityField": "sku",
+      "otherEntityName": "product",
+      "relationshipName": "product",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one",
+      "relationshipValidateRules": "required"
+    },
+    {
+      "otherEntityName": "cart",
+      "otherEntityRelationshipName": "items",
+      "relationshipName": "cart",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-one",
+      "relationshipValidateRules": "required"
+    }
+  ],
+  "searchEngine": "no"
+}

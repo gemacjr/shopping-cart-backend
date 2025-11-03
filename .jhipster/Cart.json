@@ -1,0 +1,46 @@
+{
+  "annotations": {
+    "changelogDate": "20251014185345"
+  },
+  "applications": "*",
+  "clientRootFolder": "shoppingCartBackend",
+  "databaseType": "sql",
+  "fields": [
+    {
+      "fieldName": "userId",
+      "fieldType": "Long",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldName": "status",
+      "fieldType": "CartStatus",
+      "fieldTypeDocumentation": "Shopping cart domain model for JHipster generation.",
+      "fieldValidateRules": ["required"],
+      "fieldValues": "ACTIVE,ABANDONED,CONVERTED"
+    },
+    {
+      "fieldName": "createdDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "lastModifiedDate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "sessionId",
+      "fieldType": "String"
+    }
+  ],
+  "microserviceName": "shoppingCartBackend",
+  "name": "Cart",
+  "relationships": [
+    {
+      "otherEntityName": "cartItem",
+      "otherEntityRelationshipName": "cart",
+      "relationshipName": "items",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "searchEngine": "no"
+}

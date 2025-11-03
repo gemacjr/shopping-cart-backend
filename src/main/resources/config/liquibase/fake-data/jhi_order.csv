@@ -1,0 +1,11 @@
+id;order_number;status;total_amount;subtotal_amount;tax_amount;shipping_amount;discount_amount;order_date;shipping_address;billing_address;user_id
+1;react eek;CONFIRMED;12620.89;12000.00;500.00;150.00;29.11;2025-10-13T22:25:19;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;26456
+2;afraid utilized whose;SHIPPED;20610.21;20000.00;450.00;300.00;139.79;2025-10-14T05:37:49;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;22384
+3;readies owlishly;CANCELLED;30479.26;30000.00;800.00;250.00;570.74;2025-10-13T19:26:57;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;28901
+4;trust;CANCELLED;14129.55;14000.00;180.00;75.00;125.45;2025-10-14T01:54:40;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;2438
+5;shush out;CONFIRMED;4471.26;4200.00;150.00;170.00;48.74;2025-10-14T03:37:30;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;3845
+6;phooey cone;DELIVERED;13092.21;12700.00;400.00;150.00;157.79;2025-10-14T06:04:13;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;13299
+7;lined;DELIVERED;9298.46;9400.00;150.00;90.00;341.54;2025-10-13T20:04:00;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;3075
+8;furiously likewise;SHIPPED;13221.66;12800.00;340.00;190.00;108.34;2025-10-14T09:48:22;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;3560
+9;very;CONFIRMED;24919.54;24500.00;700.00;260.00;540.46;2025-10-14T17:47:32;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;18515
+10;an but lend;CANCELLED;6865.74;6900.00;120.00;80.00;234.26;2025-10-14T15:08:24;../fake-data/blob/hipster.txt;../fake-data/blob/hipster.txt;27108

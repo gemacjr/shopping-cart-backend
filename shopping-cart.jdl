@@ -1,0 +1,69 @@
+/**
+ * Shopping cart domain model for JHipster generation.
+ */
+
+enum CartStatus {
+  ACTIVE,
+  ABANDONED,
+  CONVERTED
+}
+
+enum OrderStatus {
+  PENDING,
+  CONFIRMED,
+  SHIPPED,
+  DELIVERED,
+  CANCELLED
+}
+
+entity Product {
+  name String required,
+  description TextBlob,
+  price BigDecimal required,
+  sku String required unique,
+  stockQuantity Integer required,
+  category String,
+  imageUrl String,
+  isActive Boolean
+}
+
+entity Cart {
+  userId Long required,
+  status CartStatus required,
+  createdDate Instant,
+  lastModifiedDate Instant,
+  sessionId String
+}
+
+entity CartItem {
+  quantity Integer required min(1),
+  unitPrice BigDecimal required,
+  totalPrice BigDecimal,
+  addedDate Instant
+}
+
+entity Order {
+  orderNumber String required unique,
+  status OrderStatus required,
+  totalAmount BigDecimal required,
+  orderDate Instant,
+  shippingAddress TextBlob,
+  billingAddress TextBlob,
+  userId Long required
+}
+
+entity OrderItem {
+  quantity Integer required,
+  unitPrice BigDecimal required,
+  totalPrice BigDecimal
+}
+
+relationship OneToMany {
+  Cart{items} to CartItem{cart required},
+  Order{items} to OrderItem{order required}
+}
+
+relationship ManyToOne {
+  CartItem{product(sku) required} to Product,
+  OrderItem{product(sku) required} to Product
+}
