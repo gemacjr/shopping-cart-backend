@@ -26,10 +26,12 @@ public class OrderItem implements Serializable {
     private Long id;
 
     @NotNull
+    @Min(value = 1)
     @Column(name = "quantity", nullable = false)
     private Integer quantity;
 
     @NotNull
+    @DecimalMin(value = "0.0")
     @Column(name = "unit_price", precision = 21, scale = 2, nullable = false)
     private BigDecimal unitPrice;
 
