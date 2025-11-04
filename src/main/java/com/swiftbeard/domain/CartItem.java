@@ -32,6 +32,7 @@ public class CartItem implements Serializable {
     private Integer quantity;
 
     @NotNull
+    @DecimalMin(value = "0.0")
     @Column(name = "unit_price", precision = 21, scale = 2, nullable = false)
     private BigDecimal unitPrice;
 

@@ -33,6 +33,7 @@ public class Product implements Serializable {
     private String description;
 
     @NotNull
+    @DecimalMin(value = "0.0")
     @Column(name = "price", precision = 21, scale = 2, nullable = false)
     private BigDecimal price;
 
@@ -41,6 +42,7 @@ public class Product implements Serializable {
     private String sku;
 
     @NotNull
+    @Min(value = 0)
     @Column(name = "stock_quantity", nullable = false)
     private Integer stockQuantity;
 

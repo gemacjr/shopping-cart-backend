@@ -39,18 +39,23 @@ public class Order implements Serializable {
     private OrderStatus status;
 
     @NotNull
+    @DecimalMin(value = "0.0")
     @Column(name = "total_amount", precision = 21, scale = 2, nullable = false)
     private BigDecimal totalAmount;
 
+    @DecimalMin(value = "0.0")
     @Column(name = "subtotal_amount", precision = 21, scale = 2)
     private BigDecimal subtotalAmount;
 
+    @DecimalMin(value = "0.0")
     @Column(name = "tax_amount", precision = 21, scale = 2)
     private BigDecimal taxAmount;
 
+    @DecimalMin(value = "0.0")
     @Column(name = "shipping_amount", precision = 21, scale = 2)
     private BigDecimal shippingAmount;
 
+    @DecimalMin(value = "0.0")
     @Column(name = "discount_amount", precision = 21, scale = 2)
     private BigDecimal discountAmount;
 
